@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Curso de HTML",
+    "body": "Aprende a estructurar páginas web con HTML."
+  },
+  {
+    "id": 2,
+    "title": "Curso de CSS",
+    "body": "Domina los estilos y el diseño web moderno."
+  },
+  {
+    "id": 3,
+    "title": "Curso de JavaScript",
+    "body": "Haz tus páginas interactivas con JS."
+  }
+]
